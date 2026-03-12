@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.mp4
+*.tmp
+temp/
+.DS_Store
+.idea/
+.vscode/
